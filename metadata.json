@@ -1,0 +1,6 @@
+{
+  "name": "Ujian Sumatif IPAS Kelas X",
+  "description": "Aplikasi Ujian Sumatif Akhir Semester Ganjil IPAS Kelas X model TKA dengan pengamanan anti-pindah aplikasi, timer real-time 60 menit, editor soal, dan integrasi Google Sheets per kelas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

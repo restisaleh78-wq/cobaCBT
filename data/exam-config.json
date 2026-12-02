@@ -1,0 +1,846 @@
+{
+  "id": "ipas-sas-ganjil-2026",
+  "title": "UJIAN SUMATIF 2026 IPAS Semester 1",
+  "subtitle": "Sumatif Akhir Semester Ganjil Kelas X — Model TKA",
+  "teacherName": "Resti Maulidya Saleh, S.Pd.,M.Pd",
+  "subject": "IPAS",
+  "examLevel": "Kelas X",
+  "durationMinutes": 60,
+  "studentToken": "IPAS123*",
+  "teacherPassword": "1234567",
+  "classes": [
+    "X TKJ",
+    "X PHT",
+    "X ULP"
+  ],
+  "sheetsConfig": {
+    "spreadsheetId": "",
+    "spreadsheetUrl": "",
+    "spreadsheetTitle": "",
+    "appsScriptUrl": "",
+    "autoSyncEnabled": true
+  },
+  "updatedAt": "2026-11-30T00:00:00.000Z",
+  "questions": [
+    {
+      "id": "q-2",
+      "number": 2,
+      "type": "essay",
+      "prompt": "Bagaimana cara kamu menjaga kelestarian lingkungan sekitar?",
+      "points": 10
+    },
+    {
+      "id": "q-3",
+      "number": 3,
+      "type": "essay",
+      "prompt": "Menurut kamu, mengapa kebutuhan pokok harus dipenuhi terlebih dahulu daripada kebutuhan lainnya?",
+      "points": 10
+    },
+    {
+      "id": "q-4",
+      "number": 4,
+      "type": "essay",
+      "prompt": "Tuliskan manfaat yang kamu rasakan dengan adanya lembaga keuangan seperti gambar ...",
+      "imageUrl": "/images/soal/soal_4_brilink.jpg",
+      "imageCaption": "Gambar Soal No. 4 — Agen BRILink (Layanan Transaksi Keuangan Tanpa Kantor)",
+      "points": 10
+    },
+    {
+      "id": "q-5",
+      "number": 5,
+      "type": "pg",
+      "prompt": "Berikut ini merupakan komponen abiotik penyusun ekosistem adalah.....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Semut, Ulat, Kecoak, dan Ular"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Air, Ulat, Udara, dan Tanah"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Batu, Air, Semut, dan Udara"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Batu, Tanah, Air, dan Udara"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "Udara, Suhu, dan Rumput"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-6",
+      "number": 6,
+      "type": "pg",
+      "prompt": "Sekumpulan individu sejenis yang menempati daerah tertentu disebut...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Individu"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Populasi"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Ekosistem"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Komunitas"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "Biosfer"
+        }
+      ],
+      "correctOptionId": "B"
+    },
+    {
+      "id": "q-7",
+      "number": 7,
+      "type": "pg",
+      "prompt": "Nama lapisan atmosfer yang kosong adalah ...",
+      "imageUrl": "/images/soal/soal_7_atmosfer.png",
+      "imageCaption": "Diagram Lapisan Atmosfer Bumi (Soal No. 7)",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Troposfer"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Ionosfer"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Zoonosfer"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Risanosfer"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "Tiponosfer"
+        }
+      ],
+      "correctOptionId": "A"
+    },
+    {
+      "id": "q-8",
+      "number": 8,
+      "type": "pg",
+      "prompt": "proses penguapan air baik di perairan darat maupun perairan lautan...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "infiltrasi"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "kondensasi"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "evaporasi"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "presipitasi"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "transpirasi"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-9",
+      "number": 9,
+      "type": "pg",
+      "prompt": "Dampak perubahan iklim kecuali ...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "meningkatnya suhu air"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "perubahan pola curah hujan"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "meningkatknya ikan di laut"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "naiknya permukaan air laut"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "kerusakan terumbu karang"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-10",
+      "number": 10,
+      "type": "pg",
+      "prompt": "Segala sesuatu yang menempati ruang dan mempunyai massa disebut ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "unsur"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "zat tunggal"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "materi"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "campuran"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-11",
+      "number": 11,
+      "type": "pg",
+      "prompt": "Materi berupa kumpulan dua zat atau lebih disebut ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "zat tunggal"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "zat padat"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "campuran"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "zat cair"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-12",
+      "number": 12,
+      "type": "pg",
+      "prompt": "Berikut yang bukan termasuk wujud materi adalah ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "padat"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "cair"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "gas"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "es"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-13",
+      "number": 13,
+      "type": "pg",
+      "prompt": "campuran yang memiliki bagian penyusun yang masih dapat dibedakan satu sama lain disebut campuran ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "murni"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "tidak murni"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "homogen"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "heterogen"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-14",
+      "number": 14,
+      "type": "pg",
+      "prompt": "Proses menyublim ditunjukkan oleh nomor ...",
+      "imageUrl": "/images/soal/soal_14_perubahan_wujud.png",
+      "imageCaption": "Diagram Perubahan Wujud Zat Padat, Cair, dan Gas (Soal No. 14)",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "4"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "5"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-15",
+      "number": 15,
+      "type": "pg",
+      "prompt": "Ibu membuat kue bolu menggunakan mentega. Ibu memanaskan wajan kemudian mentega dimasukkan ke dalam wajan panas. Perubahan wujud zat setelah mentega dimasukkan ke dalam wajan disebut peristiwa ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "mengkristal"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "membeku"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "menguap"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "mencair"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-16",
+      "number": 16,
+      "type": "pg",
+      "prompt": "Manakah dari berikut ini yang tidak termasuk perubahan fisika?",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Kertas dirobek"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Besi berkarat"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Air menguap"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Gula dilarutkan dari air"
+        }
+      ],
+      "correctOptionId": "B"
+    },
+    {
+      "id": "q-17",
+      "number": 17,
+      "type": "pg",
+      "prompt": "Proses pembusukan buah-buahan adalah contoh dari…",
+      "imageUrl": "/images/soal/soal_17_apel_busuk.png",
+      "imageCaption": "Ilustrasi Apel Segar dan Apel Membusuk (Soal No. 17)",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Perubahan wujud"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Tidak ada perubahan"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Perubahan fisika"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Perubahan kimia"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-18",
+      "number": 18,
+      "type": "pg",
+      "prompt": "Manakah dari berikut ini yang merupakan contoh perubahan fisika?",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Susu menjadi yoghurt",
+          "imageUrl": "/images/soal/soal_18a_susu_yoghurt.png"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Besi berkarat",
+          "imageUrl": "/images/soal/soal_18b_besi_karat.png"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Kayu dibakar menjadi abu",
+          "imageUrl": "/images/soal/soal_18c_kayu_abu.png"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Es batu mencair",
+          "imageUrl": "/images/soal/soal_18d_es_mencair.png"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-19",
+      "number": 19,
+      "type": "pg",
+      "prompt": "Gambar berikut merupakan salah satu bentuk kebutuhan ....",
+      "imageUrl": "/images/soal/soal_19_rumah_primer.png",
+      "imageCaption": "Gambar Rumah Tempat Tinggal (Soal No. 19)",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Primer"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Tersier"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "yang akan datang"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "sekunder"
+        }
+      ],
+      "correctOptionId": "A"
+    },
+    {
+      "id": "q-20",
+      "number": 20,
+      "type": "pg",
+      "prompt": "Ketika bertugas di Bali Ibu Marina membeli oleh-oleh untuk kedua anaknya Kamal dan Khalifa. Ibu Marina membelikan sebuah kemeja pantai untuk Kamal sedangkan untuk Khalifa, ibu Marina membelikan sebuah rok pantai.\n\nBerdasarkan uraian di atas, salah satu faktor yang mempengaruhi kebutuhan manusia adalah ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Tingkat Pendidikan"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Jenis Kelamin"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Selera Masyarakat"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Tingkat Pendapatan"
+        }
+      ],
+      "correctOptionId": "B"
+    },
+    {
+      "id": "q-21",
+      "number": 21,
+      "type": "pg",
+      "prompt": "Berikut ini yang merupakan kegiatan ekonomi adalah ...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Produksi, Industri, Distribusi"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Industri, Distribusi, Intensifikasi"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Produksi, Distribusi, Konsumsi"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Investasi, Industri, Konsumsi"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-22",
+      "number": 22,
+      "type": "pg",
+      "prompt": "Untuk mendapatkan barang yang jumlahnya terbatas maka diperlukan pengorbanan. Hal tersebut merupakan pengertian dari....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "barang produksi"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "barang bebas"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "barang ekonomi"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "barang konsumsi"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-23",
+      "number": 23,
+      "type": "pg",
+      "prompt": "Pelaku kegiatan ekonomi masyarakat terbagi dalam rumah tangga....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Pemakai, penghasil, penyalur dan impor"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Pemakai, penghasil, penyalur, dan ekspor"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Produsen, konsumen, pengecer, dan pengusaha"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Produsen, konsumen, pemerintah, dan luar negeri"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-24",
+      "number": 24,
+      "type": "pg",
+      "prompt": "Faktor-faktor yang memengaruhi konsumsi adalah ....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "teknologi"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "biaya produksi"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "pendapatan masyarakat"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "kemungkinan laba"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-25",
+      "number": 25,
+      "type": "pg",
+      "prompt": "Kondisi dimana barang dan jasa yang tersedia jumlahnya banyak tetapi belum dapat memenuhi seluruh kebutuhan masyarakat disebut....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Scarcity"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Oportunity"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Kelangkaan"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Keseimbangan"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-26",
+      "number": 26,
+      "type": "pg",
+      "prompt": "Sejumlah barang yang dibeli oleh konsumen pada harga tertentu atas kesepakatan harga dengan produsen disebut....",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Produksi"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Konsumsi"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Distribusi"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "Permintaan"
+        }
+      ],
+      "correctOptionId": "D"
+    },
+    {
+      "id": "q-27",
+      "number": 27,
+      "type": "pg",
+      "prompt": "Apabila harga bensin naik, maka jumlah permintaan sepeda motor akan mengalami...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "kenaikan"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "penurunan"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "tetap"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "stabil"
+        }
+      ],
+      "correctOptionId": "B"
+    },
+    {
+      "id": "q-28",
+      "number": 28,
+      "type": "pg",
+      "prompt": "Jika pendapatan masyarakat naik, permintaan masyarakat akan suatu barang akan...",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "stabil"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "sebanding"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "naik"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "turun"
+        }
+      ],
+      "correctOptionId": "C"
+    },
+    {
+      "id": "q-29",
+      "number": 29,
+      "type": "pg",
+      "prompt": "Banyak jumlah barang/jasa yang ditawarkan pada berbagai tingkat harga dan waktu tertentu disebut … .",
+      "points": 1,
+      "options": [
+        {
+          "id": "A",
+          "label": "A",
+          "text": "Keinginan"
+        },
+        {
+          "id": "B",
+          "label": "B",
+          "text": "Permintaan"
+        },
+        {
+          "id": "C",
+          "label": "C",
+          "text": "Barang"
+        },
+        {
+          "id": "D",
+          "label": "D",
+          "text": "kebutuhan"
+        },
+        {
+          "id": "E",
+          "label": "E",
+          "text": "penawaran"
+        }
+      ],
+      "correctOptionId": "E"
+    }
+  ]
+}
